@@ -9,5 +9,5 @@
 
 ---
 Example:
-1. [Trigger](https://github.com/zhamri/MyClass-SQLite/wiki/Trigger)
+* [Trigger](https://github.com/zhamri/MyClass-SQLite/wiki/Trigger)
 
