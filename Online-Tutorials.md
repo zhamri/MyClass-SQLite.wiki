@@ -9,3 +9,4 @@
 1. [techonthenet](https://www.techonthenet.com/sqlite/index.php)
 1. [tutlane](https://www.tutlane.com/tutorial/sqlite)
 1. [zetcode](http://zetcode.com/db/sqlite/)
+1. [linuxgazette](https://linuxgazette.net/109/chirico1.html)
