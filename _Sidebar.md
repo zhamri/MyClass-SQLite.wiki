@@ -10,5 +10,6 @@
 [Online Tutorials](https://github.com/zhamri/MyClass-SQLite/wiki/Online-Tutorials)
 
 ---
-[Trigger](https://github.com/zhamri/MyClass-SQLite/wiki/Trigger)
+Example:
+1. [Trigger](https://github.com/zhamri/MyClass-SQLite/wiki/Trigger)
 
