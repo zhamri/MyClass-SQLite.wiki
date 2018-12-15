@@ -3,6 +3,7 @@
 * [Download SQLite](https://www.sqlite.org/download.html)  
 * [SQLite-Manager](https://github.com/zhamri/MyClass-SQLite/wiki/SQLite-Manager)  
 * [Online Tutorials](https://github.com/zhamri/MyClass-SQLite/wiki/Online-Tutorials)
+* [YouTube](https://github.com/zhamri/MyClass-SQLite/wiki/YouTube)
 * [Other References](https://github.com/zhamri/MyClass-SQLite/wiki/References)
 
 ---
