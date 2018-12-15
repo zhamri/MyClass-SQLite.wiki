@@ -1,0 +1,7 @@
+1. [SQLite Manager (Chrome)](https://chrome.google.com/webstore/detail/sqlite-manager/njognipnngillknkhikjecpnbkefclfe?hl=en)
+1. [sqlitebrowser](https://sqlitebrowser.org/)
+1. [SQLiteManager](https://www.sqlabs.com/sqlitemanager.php)
+1. [SQLVue](http://www.logicalvue.com/sqlvue/)
+1. [TablePlus](https://tableplus.io/)
+1. [SQLPro for SQLite](https://www.sqlitepro.com/?ref=producthunt)
+1. [SQLite Studio](https://sqlitestudio.pl/index.rvt)
