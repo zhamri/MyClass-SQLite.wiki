@@ -1,5 +1,3 @@
-# Command Line Examples:
-
 ## Check Version:
 ```
 $ sqlite3 -version
