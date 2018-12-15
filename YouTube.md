@@ -1,0 +1,2 @@
+1. [SQLite3 Tutorial](https://www.youtube.com/watch?v=QjICgmk31js&list=PLUI_Y8evVCtlS2dKGJvFkmlhhz-gWeI6T&t=0s&index=3)
+1. [SQLite Tutorial: Using SQLite Database on Mac!](https://www.youtube.com/watch?v=iyXYwNQC6ag&list=PLUI_Y8evVCtlS2dKGJvFkmlhhz-gWeI6T&index=1)
