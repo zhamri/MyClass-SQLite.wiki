@@ -1,0 +1,11 @@
+
+1. [sqlite.org](https://www.sqlite.org/quickstart.html)
+1. [sqlitetutorial](http://www.sqlitetutorial.net/)
+1. [tutorialspoint](https://www.tutorialspoint.com/sqlite/)
+1. [quackit](https://www.quackit.com/sqlite/tutorial/)
+1. [javatpoint](https://www.javatpoint.com/sqlite-tutorial)
+1. [w3big](http://www.w3big.com/sqlite/default.html)
+1. [guru99](https://www.guru99.com/sqlite-tutorial.html)
+1. [techonthenet](https://www.techonthenet.com/sqlite/index.php)
+1. [tutlane](https://www.tutlane.com/tutorial/sqlite)
+1. [zetcode](http://zetcode.com/db/sqlite/)
