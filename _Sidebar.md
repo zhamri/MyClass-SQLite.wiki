@@ -11,3 +11,6 @@
 Example:
 * [Trigger](https://github.com/zhamri/MyClass-SQLite/wiki/Trigger)
 
+---
+[References](https://github.com/zhamri/MyClass-SQLite/wiki/References)
+
