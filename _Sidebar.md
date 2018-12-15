@@ -9,4 +9,7 @@
 * [Command Line](https://github.com/zhamri/MyClass-SQLite/wiki/Command-Line)
 * [Trigger](https://github.com/zhamri/MyClass-SQLite/wiki/Trigger)
 
+---
+* [Java](https://github.com/zhamri/MyClass-SQLite/wiki/Java)
+
 
