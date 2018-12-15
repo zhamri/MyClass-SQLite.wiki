@@ -10,6 +10,7 @@
 * [Trigger](https://github.com/zhamri/MyClass-SQLite/wiki/Trigger)
 
 ---
-* [Java](https://github.com/zhamri/MyClass-SQLite/wiki/Java)
+* [SQLite with Java](https://github.com/zhamri/MyClass-SQLite/wiki/Java)
+* [SQLite with Python](https://github.com/zhamri/MyClass-SQLite/wiki/Python)
 
 
